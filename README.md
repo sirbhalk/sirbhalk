@@ -8,6 +8,7 @@ I build Shopify apps, SaaS platforms and AI tools that real merchants use every 
 ### What I build
 
 - **Shopify apps:** embedded apps, Admin GraphQL API, OAuth, billing, webhooks, theme extensions
+- **Shopify themes:** 10+ stores built from scratch or customized, with custom Liquid sections and blocks (OS 2.0)
 - **AI in production:** AI support agents, AI ad and video generation, AI product sheets from photos
 - **Full-stack SaaS:** multi-tenant platforms, dashboards, WhatsApp and Meta integrations
 - **Real-time 3D:** Three.js and React Three Fiber, from product mockups to a full browser game
@@ -22,13 +23,14 @@ I build Shopify apps, SaaS platforms and AI tools that real merchants use every 
 | **[DIJLA TOURS](https://www.dijlatours.com)** | Car-rental website in FR/AR/EN with local SEO, a booking system and team dashboards | Next.js · Turso |
 | **[3Dmock.app](https://3dmock.app)** | 3D apparel mockup generator with JPG, GIF and MP4 export | React 19 · R3F · Stripe |
 | **MagiJouets** | Operations system for a toy brand on Shopify: AI product sheets, order tracking, WhatsApp confirmation | Node.js · Express · PostgreSQL |
+| **Shopify themes** | 10+ stores built or customized, live examples [Nuxelya](https://nuxelya.com) and [Glomart](https://glomarrt.com) (Arabic RTL) | Liquid · OS 2.0 · JavaScript |
 | **MysteryDrop** | Embedded Shopify app that runs timed mystery-discount events | Shopify GraphQL Admin API · Prisma |
 
 My client and product code lives in private repositories. Happy to walk you through it on a call.
 
 ### Stack
 
-`TypeScript` `JavaScript` `React` `Next.js` `Remix / React Router` `Node.js` `Express` `GraphQL` `Prisma` `PostgreSQL` `MySQL` `MongoDB` `Three.js` `Shopify` `OpenAI` `Stripe` `Cloudflare` `Vercel` `Render` `Python`
+`TypeScript` `JavaScript` `React` `Next.js` `Remix / React Router` `Node.js` `Express` `GraphQL` `Prisma` `PostgreSQL` `MySQL` `MongoDB` `Three.js` `Shopify` `Liquid` `OpenAI` `Stripe` `Cloudflare` `Vercel` `Render` `Python`
 
 ### Contact
 
