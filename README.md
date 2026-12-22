@@ -1,6 +1,6 @@
 <h1>Hi, I'm Abdellahe 👋</h1>
 
-**Shopify App & Full-Stack Developer · AI in production · Real-time 3D on the web**
+**Shopify App & Full-Stack Developer · AI in production · Real-time 3D on the web**<br>
 Rabat-Salé-Kénitra, Morocco · Open to remote work and relocation (Europe, Canada)
 
 I build Shopify apps, SaaS platforms and AI tools that real merchants use every day, from the first idea to the bug that only shows up in production. Freelance since 2022, and Full-Stack & Shopify Developer at Webinnovate (Jan 2025 – Sep 2026).
